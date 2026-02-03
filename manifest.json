@@ -1,0 +1,31 @@
+{
+    "name": "Jeremy Tyler - Author",
+    "short_name": "Jeremy Tyler",
+    "description": "Official website of Jeremy Tyler — author, chef, and advocate for self-discovery. Explore books, blogs, and inspiring stories.",
+    "start_url": "/",
+    "display": "standalone",
+    "background_color": "#ffffff",
+    "theme_color": "#4692A6",
+    "orientation": "portrait-primary",
+    "scope": "/",
+    "lang": "en",
+  
+    "icons": [
+      {
+        "src": "assets/images/favicon.png",
+        "sizes": "192x192",
+        "type": "image/png"
+      },
+      {
+        "src": "assets/images/favicon.png",
+        "sizes": "512x512",
+        "type": "image/png"
+      },
+      {
+        "src": "assets/images/favicon.png",
+        "sizes": "180x180",
+        "type": "image/png"
+      }
+    ]
+  }
+  
